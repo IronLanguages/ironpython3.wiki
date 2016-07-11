@@ -7,5 +7,6 @@ This article contains a list of feature and its implementation status.
 | Ordering Comparisons | [Info](https://docs.python.org/3.0/whatsnew/3.0.html#ordering-comparisons) | Unkown  | |
 | - None </> None => TypeError exception |  | NOT IMPLEMENTED  |  |
 | Integers | | Unkown  | |
+| - 1/2 returns a float | [PEP 238 -- Changing the Division Operator](http://www.python.org/dev/peps/pep-0238) | NOT IMPLEMENTED | type(1/2) => <type 'float'> |
 | Text Vs. Data Instead Of Unicode Vs. 8-bit | | Unkown  | |
 | New Syntax | | Unkown  | |
