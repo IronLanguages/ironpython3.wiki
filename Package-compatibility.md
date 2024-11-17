@@ -1,16 +1,15 @@
-# Package compatibility
+> [!NOTE]
+> IronPython does not currently support packages which are C extension modules.
 
-Note that IronPython does not currently support packages which are C extension modules.
-
-## numpy
+## `numpy`
 
 :warning: Not supported - C extension module.
 
-## pandas
+## `pandas`
 
 :warning: Not supported - requires `numpy`.
 
-## pytest (4.6.11)
+## `pytest` (4.6.11)
 
 To install:
 ```
@@ -32,14 +31,14 @@ with:
 tmpfile = EncodedFile(f, getattr(f, "encoding", "utf-8"))
 ```
 
-## requests (2.21.0)
+## `requests` (2.21.0)
 
 To install:
 ```
 ipy -m pip install requests==2.21.0
 ```
 
-## sympy (1.4)
+## `sympy` (1.4)
 
 To install:
 ```
