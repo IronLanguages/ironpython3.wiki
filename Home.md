@@ -1,4 +1,4 @@
-![IronPython Console](https://github.com/user-attachments/assets/935c7935-139d-420a-99ce-51ab19a038b2)
+![IronPython Console](https://github.com/user-attachments/assets/ea038aa3-36fa-42c3-b72f-a79ae06fdada)
 
 **IronPython** is a popular, open-source implementation of Python 3.x for .NET that is built on top of its very own [Dynamic Language Runtime](https://github.com/IronLanguages/dlr).
 
