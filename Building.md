@@ -1,5 +1,3 @@
-# Building IronPython3
-
 To build IronPython3 you will need the [.NET SDK (minimum v6.0.100)](https://dotnet.microsoft.com/download/visual-studio-sdks).
 
 See [Getting the Sources](getting-the-sources.md) for information on getting the source for IronPython3.
