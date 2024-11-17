@@ -1,5 +1,3 @@
-# Upgrading from IronPython 2 to 3
-
 IronPython 3.4 uses Python 3.4 syntax and standard libraries and so your Python code will need to be updated accordingly. There are numerous tools and guides available on the web to help porting from Python 2 to 3.
 
 ## Binary compatibility
