@@ -5,12 +5,23 @@
 ### [🏡 Home](https://github.com/IronLanguages/IronPython3/wiki/Home)
 > `no subdirectories`
 
-### [🐍 Using IronPython](https://github.com/IronLanguages/ironpython3/wiki/Installing)
+### 🐍 Using IronPython
+> [`Installing IronPython`](https://github.com/IronLanguages/ironpython3/wiki/Installing)
+>
 > [`Differences from CPython`](https://github.com/IronLanguages/ironpython3/wiki/Differences-from-CPython)
 >
 > [`Package compatibility`](https://github.com/IronLanguages/ironpython3/wiki/Package-compatibility)
 >
 > [`Upgrading from IronPython2`](https://github.com/IronLanguages/ironpython3/wiki/Upgrading-from-IronPython2)
+>
+> [`Feature symbols`](https://github.com/IronLanguages/ironpython3/wiki/Feature-Symbols)
+
+### 🛠️ Contributing
+> [`Clone the repo`](https://github.com/IronLanguages/ironpython3/wiki/Getting-the-sources)
+>
+> [`Modifying the code`](https://github.com/IronLanguages/ironpython3/wiki/Modifying-the-sources)
+>
+> [`Building from source`](https://github.com/IronLanguages/ironpython3/wiki/Building)
 
 ### [📋 What's New](https://github.com/IronLanguages/ironpython3/wiki/WhatsNew)
 
