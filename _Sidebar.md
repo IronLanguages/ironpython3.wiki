@@ -5,7 +5,7 @@
 ### [🏡 Home](https://github.com/IronLanguages/IronPython3/wiki/Home)
 > `no subdirectories`
 
-### 🐍 Using IronPython
+### [🐍 Using IronPython](https://github.com/IronLanguages/ironpython3/wiki/Using-IronPython)
 > [`Installing IronPython`](https://github.com/IronLanguages/ironpython3/wiki/Installing)
 >
 > [`Differences from CPython`](https://github.com/IronLanguages/ironpython3/wiki/Differences-from-CPython)
