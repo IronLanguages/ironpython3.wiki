@@ -24,7 +24,7 @@ Other options available for `make.ps1` are
 
 ```
 -configuration (debug/release)   The configuration to build for
--platform (x86/x64)              The platform to use in running tests
+-platform (x86/x64/arm64)        The platform to use in running tests
 -runIgnored                      Run tests that are marked as ignored in the .ini manifests
 -frameworks                      A comma separated list of frameworks to run tests for
                                  (use nomenclature as is used in msbuild files for TargetFrameworks)
