@@ -9,13 +9,23 @@ ipy -m pip install --upgrade setuptools
 > [!NOTE]
 > IronPython does not currently support packages which are CPython extension modules (i.e depend on CPython's `.dll`/`.so`/`.dylib`).
 
-## `numpy`
 
-:warning: Not supported - CPython extension module.
+## :warning: Known unsupported packages
 
-## `pandas`
+Unsupported package | Reason
+--------------------|-------
+`numpy`             | [CPython extension module](https://github.com/IronLanguages/ironpython3/issues/1621)
+`pandas`            | requires `numpy`
+`scipy`             | [requires `numpy`](https://github.com/IronLanguages/ironpython3/issues/355)
+`opencv-python`     | [requires `numpy`](https://github.com/IronLanguages/ironpython3/issues/1268)
+`pytorch`           | [requires `numpy`](https://github.com/IronLanguages/ironpython3/issues/1501)
+`scikit-learn`      | [requires `numpy`](https://github.com/IronLanguages/ironpython3/issues/1927)
+`onnx`              | [requires `numpy`](https://github.com/IronLanguages/ironpython3/issues/1930)
+`dedupe`            | [requires `numpy`](https://github.com/IronLanguages/ironpython3/issues/592)
+`imutils`           | [requires `numpy`](https://github.com/IronLanguages/ironpython3/issues/378)
 
-:warning: Not supported - requires `numpy`.
+
+## 🟢  Known supported packages
 
 ## `pytest` (4.6.11)
 
@@ -39,12 +49,14 @@ with:
 tmpfile = EncodedFile(f, getattr(f, "encoding", "utf-8"))
 ```
 
+
 ## `requests` (2.21.0)
 
 To install:
 ```
 ipy -m pip install requests==2.21.0
 ```
+
 
 ## `sympy` (1.4)
 
