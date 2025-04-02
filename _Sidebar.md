@@ -13,8 +13,6 @@
 > [`Package compatibility`](https://github.com/IronLanguages/ironpython3/wiki/Package-compatibility)
 >
 > [`Upgrading from IronPython2`](https://github.com/IronLanguages/ironpython3/wiki/Upgrading-from-IronPython2)
->
-> [`Feature symbols`](https://github.com/IronLanguages/ironpython3/wiki/Feature-Symbols)
 
 ### 🛠️ Contributing
 > [`Clone the repo`](https://github.com/IronLanguages/ironpython3/wiki/Getting-the-sources)
@@ -22,6 +20,8 @@
 > [`Modifying the code`](https://github.com/IronLanguages/ironpython3/wiki/Modifying-the-sources)
 >
 > [`Building from source`](https://github.com/IronLanguages/ironpython3/wiki/Building)
+>
+> [`Feature symbols`](https://github.com/IronLanguages/ironpython3/wiki/Feature-Symbols)
 
 
 ### [🔩 Developer's Documentation](https://github.com/IronLanguages/ironpython3/wiki/Developers-Documentation)
