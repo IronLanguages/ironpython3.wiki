@@ -4,8 +4,9 @@
 
 **To install and run IronPython, follow these steps:**
 
-1. Download the release binary appropriate for your system from the [releases page](https://github.com/IronLanguages/ironpython3/releases/latest).
-2. Install the package by clicking on it and going through the installer.
+1. Read the [installation instructions](https://github.com/IronLanguages/ironpython3/wiki/Installing) and choose the installation method appropriate for your needs.
+2. Download the release assets appropriate for your system and your .NET type from the [releases page](https://github.com/IronLanguages/ironpython3/releases/latest).
+3. Install the package by following the chosen steps from the [installation instructions](https://github.com/IronLanguages/ironpython3/wiki/Installing).
 
 **In order to use IronPython:**
 
