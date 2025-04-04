@@ -8,6 +8,7 @@ ipy -m pip install --upgrade setuptools
 
 > [!NOTE]
 > IronPython does not currently support packages which are CPython extension modules (i.e depend on CPython's `.dll`/`.so`/`.dylib`).
+> For more info see [[Running Python packages from PyPI]].
 
 
 ## :warning: Known unsupported packages
