@@ -10,6 +10,8 @@
 >
 > [`Differences from CPython`](https://github.com/IronLanguages/ironpython3/wiki/Differences-from-CPython)
 >
+> [`Running packages from PyPI`](https://github.com/IronLanguages/ironpython3/wiki/Running-Python-packages-from-PyPI)
+>
 > [`Package compatibility`](https://github.com/IronLanguages/ironpython3/wiki/Package-compatibility)
 >
 > [`Upgrading from IronPython2`](https://github.com/IronLanguages/ironpython3/wiki/Upgrading-from-IronPython2)
