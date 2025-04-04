@@ -2,6 +2,15 @@ IronPython can be used in a variety of ways, for variety of purposes. The main o
 
 In the opposite direction, it is capable of running Python modules and packages, thus allowing .NET programs written in C#, or any other .NET language, to leverage the existing ecosystem of Python packages. But this scenario comes with some caveats — not every Python package can be used with IronPython. So the common question is "Will my favorite package from [PyPI](https://pypi.org/) run in IronPython?" Unfortunately, a short answer is "it depends." The only sure way of knowing is to try. If it works — great, please update the [list of Python packages known to work with IronPython](https://github.com/IronLanguages/ironpython3/wiki/Package-compatibility). If it doesn't, then it is still possible to get it running, depending on the type of error generated. It may be a bug in IronPython, which can be addressed. Or it may be a showstopper when the package depends on some aspect of a specific implementation by CPython (Python implementation in C). This document intends to describe what are the success factors, what to expect with packages not listed in the "Package compatibility" document, how to understand errors and possibly report them to the project.
 
+> [!NOTE]
+Before installing a Python module from PyPI, first perform a one-time preparation of a fresh IronPython installation or environment:
+>
+> ```
+> ipy -m ensurepip
+> ipy -m pip install --upgrade pip
+> ipy -m pip install --upgrade setuptools
+> ```
+
 From the perspective of package compatibility with IronPython, packages can be grouped in the following categories:
 
 ## Pure-Python packages
