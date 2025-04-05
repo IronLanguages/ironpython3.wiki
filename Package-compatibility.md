@@ -1,14 +1,16 @@
-To install a Python module from [PyPI](https://pypi.org/), first perform a one-time preparation of a fresh IronPython installation or environment:
-
-```
-ipy -m ensurepip
-ipy -m pip install --upgrade pip
-ipy -m pip install --upgrade setuptools
-```
+This document lists Python packages that are known to be supported or unsupported by IronPython. For a generic discussion about compatibility with Python packages see [[Running Python packages from PyPI]].
 
 > [!NOTE]
+> To install a Python module from [PyPI](https://pypi.org/), first perform a one-time preparation of a fresh IronPython installation or environment:
+> 
+> ```
+> ipy -m ensurepip
+> ipy -m pip install --upgrade pip
+> ipy -m pip install --upgrade setuptools
+> ```
+
+> [!WARNING]
 > IronPython does not currently support packages which are CPython extension modules (i.e depend on CPython's `.dll`/`.so`/`.dylib`).
-> For more info see [[Running Python packages from PyPI]].
 
 
 ## :warning: Known unsupported packages
