@@ -10,6 +10,8 @@
 >
 > [`Differences from CPython`](https://github.com/IronLanguages/ironpython3/wiki/Differences-from-CPython)
 >
+> [`Interop with .NET`](https://github.com/IronLanguages/ironpython3/wiki/Interop-with-.NET)
+>
 > [`Running packages from PyPI`](https://github.com/IronLanguages/ironpython3/wiki/Running-Python-packages-from-PyPI)
 >
 > [`Package compatibility`](https://github.com/IronLanguages/ironpython3/wiki/Package-compatibility)
