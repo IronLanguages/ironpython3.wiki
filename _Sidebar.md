@@ -17,6 +17,8 @@
 > [`Package compatibility`](https://github.com/IronLanguages/ironpython3/wiki/Package-compatibility)
 >
 > [`Upgrading from IronPython2`](https://github.com/IronLanguages/ironpython3/wiki/Upgrading-from-IronPython2)
+>
+> [`Differences between versions`](https://github.com/IronLanguages/ironpython3/wiki/Differences-between-versions)
 
 ### 🛠️ Contributing
 > [`Clone the repo`](https://github.com/IronLanguages/ironpython3/wiki/Getting-the-sources)
