@@ -5,11 +5,13 @@
 
 IronPython 3.4 incorporates the Python Standard Library released with CPython 3.4 and generally the language features of Python 3.4, however some language features from later Python versions may be implemented as well, especially if they are backward-compatible, that is, they do not introduce incompatibilities with Python scripts expecting Python 3.4. However, sometimes this is not desirable or possible to maintain, usually due to a bug that needed to be fixed, increased compatibility with existing 3rd party Python packages, or a general need of the maintenance of the IronPython code base. To facilitate upgrades between IronPython 3 versions, this document keeps track of such breaking changes.
 
-## Breaking changes to the .NET API after v3.4.2
+## Breaking changes to the .NET API
 
-### The constructor of `PythonTuple`
+### Added `CodeContext` parameter
 
-The signature of the contructor of `PythonTuple` (which is the class implementing the Python `tuple` type) has changed from:
+In a number of cases, public methods or constructors have an additional parameter of type `CodeContext` added (as the first parameter). To have the same behaviour as in an earlier version that did not have this parameter, use `IronPython.Runtime.DefaultContext.Default` as the first argument, or provide appropriate code context if preferred.
+
+For instance, the signature of the contructor of `PythonTuple` (which is the class implementing the Python `tuple` type) after 3.4.2 has changed from:
 
 ```csharp
 public PythonTuple([AllowNull]object o)
