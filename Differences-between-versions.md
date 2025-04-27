@@ -25,24 +25,11 @@ public PythonTuple(CodeContext context, [AllowNull]object o)
 
 The C# code that was using this constructor now must provide a context as the first argument. This context may be used to iterate the object provided as the second argument to initialize the tuple. To have the same behaviour as in the version 3.4.2 and before, use `IronPython.Runtime.DefaultContext.Default` as argument, although this may not always be the optimal context to use.
 
-### Signature changes after 3.4.2
+### Obsolete APIs
 
 #### `PythonOps`
 
-The signature of:
-
-```csharp
-public static object? CallWithArgsTuple(object func, object?[] args, object argsTuple)
-```
-
-changed to:
-
-```csharp
-public static object? CallWithArgsTuple(object func, object?[] args, IEnumerable argsTuple)
-```
-
-If the legacy code requires to call this method with `argsTuple` that is not an `IEnumerable`, convert to `IEnumerable` first, preferably without data copying, and if not possible, to `PythonTuple` through its public constructor (though this will involve a shallow copy).
-
+The `PythonOps.Call*` APIs are obsolete and will be removed in a future release. Please use the `PythonCalls.Call` APIs directly instead.
 
 ## Breaking changes to Python API
 
