@@ -29,7 +29,7 @@ The C# code that was using this constructor now must provide a context as the fi
 
 #### `PythonOps`
 
-The `PythonOps.Call*` APIs are obsolete and will be removed in a future release. Please use the `PythonCalls.Call` APIs directly instead.
+The `PythonOps.Call*` APIs are obsolete and will be removed in a future release. Please use the `PythonCalls.Call*` APIs directly instead.
 
 ## Breaking changes to Python API
 
