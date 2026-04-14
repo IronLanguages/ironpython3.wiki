@@ -75,7 +75,7 @@ engine.Execute("print('abc')"); // shows output in the "Results" pane
 dynamic ans = engine.Execute("input()"); // pauses the script and asks for input at the bottom of the "Results" pane; terminate your input with Ctrl+Z, Enter
 ```
 
-[TextStream]: https://github.com/IronLanguages/dlr/blob/main/Src/Microsoft.Scripting/Utils/TextStream.cs
+[TextStream]: https://github.com/IronLanguages/dlr/blob/main/src/core/Microsoft.Scripting/Utils/TextStream.cs
 [LINQPad]: https://www.linqpad.net/
 
 ## `int` Type
