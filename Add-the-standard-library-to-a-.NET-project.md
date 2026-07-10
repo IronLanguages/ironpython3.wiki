@@ -1,4 +1,4 @@
-`SetSearchPaths` returns sets the search paths used by the engine for loading files when a script wants to import or require another file of code.
+`ScriptEngine.SetSearchPaths` returns sets the search paths used by the engine for loading files when a script wants to import or require another file of code.
    
 ## Example
 
