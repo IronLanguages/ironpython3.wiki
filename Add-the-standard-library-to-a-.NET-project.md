@@ -1,6 +1,6 @@
 SetSearchPaths returns sets the search paths used by the engine for loading files when a script wants to import or require another file of code.
    
-**Example** 
+## Example
 
 The structure of the project
 ```
@@ -30,7 +30,8 @@ class Program
     }
 }
 ```
-**Adding multiple paths**
+
+## Adding multiple paths
 
 If the modules are distributed in different locations:
 
