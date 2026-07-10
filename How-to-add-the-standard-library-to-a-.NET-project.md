@@ -30,7 +30,7 @@ class Program
     }
 }
 ```
- ### Adding multiple paths
+**Adding multiple paths**
 
 If the modules are distributed in different locations:
 
