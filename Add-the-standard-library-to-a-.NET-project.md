@@ -79,12 +79,15 @@ def addition(a, b):
 ```
 ScriptEngine engine = Python.CreateEngine();
 
-engine.SetSearchPaths(new List<string>
+var paths = new List<string>
 {
-    @"C:\Project\Library",
-    @"D:\PythonLibst",
-    @"F:\Scripts"
-});
+   @"C:\Project\Library",
+   @"D:\PythonLibst",
+   @"F:\Scripts"
+};
+
+
+engine.SetSearchPaths(paths);
 
 engine.ExecuteFile(@"C:\Project\Library\library.py");
 ```
