@@ -12,6 +12,8 @@
 >
 > [`Interop with .NET`](https://github.com/IronLanguages/ironpython3/wiki/Interop-with-.NET)
 >
+> [`Embedding the standard library`](https://github.com/IronLanguages/ironpython3/wiki/Embedding-the-standard-library)
+>
 > [`Running packages from PyPI`](https://github.com/IronLanguages/ironpython3/wiki/Running-Python-packages-from-PyPI)
 >
 > [`Package compatibility`](https://github.com/IronLanguages/ironpython3/wiki/Package-compatibility)

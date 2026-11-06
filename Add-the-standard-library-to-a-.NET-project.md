@@ -1,4 +1,6 @@
 `ScriptEngine.SetSearchPaths` returns sets the search paths used by the engine for loading files when a script wants to import or require another file of code.
+
+To ship the standard library with your application, or embed it in your assembly, see [Embedding the standard library](https://github.com/IronLanguages/ironpython3/wiki/Embedding-the-standard-library).
    
 ## Example
 
