@@ -39,12 +39,12 @@
 
 ### [📋 What's New](https://github.com/IronLanguages/ironpython3/wiki/WhatsNew)
 
-> [`Python3.0`](https://github.com/IronLanguages/ironpython3/wiki/WhatsNew–Python3.0)
-> [`Python3.1`](https://github.com/IronLanguages/ironpython3/wiki/WhatsNew–Python3.1)
-> [`Python3.2`](https://github.com/IronLanguages/ironpython3/wiki/WhatsNew–Python3.2)
-> [`Python3.3`](https://github.com/IronLanguages/ironpython3/wiki/WhatsNew–Python3.3)
-> [`Python3.4`](https://github.com/IronLanguages/ironpython3/wiki/WhatsNew–Python3.4)
-> [`Python3.5`](https://github.com/IronLanguages/ironpython3/wiki/WhatsNew–Python3.5)
-> [`Python3.6`](https://github.com/IronLanguages/ironpython3/wiki/WhatsNew–Python3.6)
+> [`Python3.0`](https://github.com/IronLanguages/ironpython3/blob/main/WhatsNewInPython30.md)
+> [`Python3.1`](https://github.com/IronLanguages/ironpython3/blob/main/WhatsNewInPython31.md)
+> [`Python3.2`](https://github.com/IronLanguages/ironpython3/blob/main/WhatsNewInPython32.md)
+> [`Python3.3`](https://github.com/IronLanguages/ironpython3/blob/main/WhatsNewInPython33.md)
+> [`Python3.4`](https://github.com/IronLanguages/ironpython3/blob/main/WhatsNewInPython34.md)
+> [`Python3.5`](https://github.com/IronLanguages/ironpython3/blob/main/WhatsNewInPython35.md)
+> [`Python3.6`](https://github.com/IronLanguages/ironpython3/blob/main/WhatsNewInPython36.md)
 
 
