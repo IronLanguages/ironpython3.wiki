@@ -31,13 +31,19 @@ public PythonTuple(CodeContext context, [AllowNull]object o)
 
 The C# code that was using this constructor now must provide a context as the first argument. This context may be used to iterate the object provided as the second argument to initialize the tuple. To have the same behaviour as in the version 3.4.2 and before, use `IronPython.Runtime.DefaultContext.Default` as argument, although this may not always be the optimal context to use.
 
+### Planned obsolescence
+
 #### Obsolete `PythonOps` APIs
 
 The `PythonOps.Call*` APIs are obsolete and will be removed in a future release. Please use the `PythonCalls.Call*` APIs directly instead.
 
 The `PythonOps.IOError` and `PythonOps.WindowsError` methods are obsolete. Use `PythonOps.OSError` instead.
 
-#### Other changes to the .NET API
+#### Obsolete `Add` and `Multiply` on `System.Array`
+
+Those static methods in `ArrayOps` power operators `+` and `*` on `System.Array` (as the first argument). They retain their existing functionality as concatenation and repetition, but will change their meaning to element-wise addition and multiplication in the future. Hence they are marked as obsolete; migrate to own implementation of concatenation and repetition.
+
+### Other changes to the .NET API
 
 - `MemoryBufferProtocolWrapper` is now generic. To expose a `Memory<byte>` to Python, use `new MemoryBufferProtocolWrapper<byte>(memory)`.
 - The public APIs have nullable annotations, so C# code with nullable reference types enabled may get new warnings.
@@ -66,6 +72,12 @@ The `import` statement and `__import__` go through `importlib._bootstrap`, as in
 #### .NET namespaces
 
 The `__name__` and `repr` of a .NET namespace use its full name, e.g. `System.Collections` instead of `Collections`.
+
+### Future change warnings
+
+#### Operators `+` and `*` on `System.Array`
+
+In this version, any use of those operators on `System.Array` as the first argument generates `FutureWarning`. The behavoiur of the operators stays the same (concatenation and repetition, like for lists), but will change in a future IronPython release to element-wise addition and multiplication, to better match the semantics of N-dimensional arrays like in NumPy.
 
 # IronPython 3.6
 
